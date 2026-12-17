@@ -1,6 +1,6 @@
 # 🎵 Raaga – Your Personal Music Player
 
-Raaga is a music player application built using React Native and Expo. It provides a simple and interactive way to listen to music, organise playlists, and save favourite songs.
+Raaga is a mobile music player application built using **React Native and Expo**. It provides a simple and interactive experience for playing music, managing playlists, searching songs, and saving favourite tracks.
 
 ## ✨ Features
 
@@ -12,7 +12,7 @@ Raaga is a music player application built using React Native and Expo. It provid
 - ➕ Add songs to playlists
 - 🗑️ Delete playlists
 - 🔍 Search for songs
-- 💾 Save playlists and liked songs locally
+- 💾 Persistent storage for playlists and liked songs
 - 🎵 Mini-player for convenient playback
 
 ## 🛠️ Technologies Used
@@ -24,11 +24,29 @@ Raaga is a music player application built using React Native and Expo. It provid
 - AsyncStorage
 - React Native Community Slider
 
+## 📸 Screenshots
+
+### Home Screen
+![Raaga Home](screenshots/home.jpeg)
+
+### Search Screen
+![Search Songs](screenshots/search.jpeg)
+
+### Library Screen
+![Music Library](screenshots/library.jpeg)
+
+### Playlists
+![Playlist Details](screenshots/playlists.jpeg)
+
+### Main Music Player
+![Music Player](screenshots/main%20page.jpeg)
+
 ## 📁 Project Structure
 
 ```text
 Raaga/
 ├── assets/
+├── screenshots/
 ├── App.js
 ├── index.js
 ├── playlists.js
@@ -38,8 +56,25 @@ Raaga/
 
 ## 🚀 Getting Started
 
-1. Clone or download the project.
-2. Open the project folder in a terminal.
+### Prerequisites
+
+- Node.js and npm
+- Expo Go on your mobile device
+
+### Installation
+
+1. Clone the repository:
+
+```bash
+git clone https://github.com/prathee1619/Raaga.git
+```
+
+2. Navigate into the project folder:
+
+```bash
+cd Raaga
+```
+
 3. Install dependencies:
 
 ```bash
@@ -54,24 +89,10 @@ npx expo start
 
 5. Scan the QR code using Expo Go.
 
-## 👩‍💻 About the Project
+**Note:** The local MP3 files are not included in the GitHub repository. Add your own audio files using the filenames expected by the app before running it.
 
-Raaga was developed as a project to explore mobile application development, React Native components, audio playback, and local data storage.
+## 🎯 About the Project
+
+Raaga was developed to explore mobile application development, React Native components, audio playback, playlist management, and local data persistence.
 
 **Made with ❤️ and passion for music.**
-## 📸 Screenshots
-
-### Home Screen
-![Raaga Home](screenshots/home.jpeg)
-
-### Search
-![Search Songs](screenshots/search.jpeg)
-
-### Library
-![Music Library](screenshots/library.jpeg)
-
-### Playlist Details
-![Playlist Details](screenshots/playlists.jpeg)
-
-### Main Player
-![Music Player](screenshots/main%20page.jpeg)
